@@ -10,7 +10,13 @@
 *credential*
 *.cookie*
 
-# ── 이미지가 아닌 파일 (이 저장소에는 완성 슬라이드 이미지만) ──
+# ── 이미지가 아닌 파일 (이 저장소에는 완성 JPEG 슬라이드만) ──
+*.png
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
 *.txt
 *.html
 *.htm
