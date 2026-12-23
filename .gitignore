@@ -1,0 +1,39 @@
+# ── 비밀·자격증명 (절대 커밋 금지) ──
+.env
+.env.*
+!.env.example
+*.token
+*.key
+*.pem
+*.p12
+*secret*
+*credential*
+*.cookie*
+
+# ── 이미지가 아닌 파일 (이 저장소에는 완성 슬라이드 이미지만) ──
+*.txt
+*.html
+*.htm
+*.css
+*.py
+*.sh
+*.json
+*.md
+!README.md
+*.log
+*.zip
+*.pdf
+*.docx
+*.xlsx
+
+# ── 프롬프트·기획 원자료 ──
+prompts/
+prompt*
+drafts/
+notes/
+
+# ── 로그·기타 ──
+logs/
+.DS_Store
+Thumbs.db
+__pycache__/
